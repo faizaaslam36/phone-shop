@@ -1,0 +1,41 @@
+@import  'tailwindcss';
+
+
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+}
+.base-button {
+  display: inline-flex;
+  min-height: 2.5rem; /* 40px (min-h-10) */
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-radius: 5px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: transparent;
+  padding: 11px 14px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.45;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.base-button:hover {
+  transform: translateY(-0.125rem); /* -2px (-translate-y-0.5) */
+}
+
+/* Tablet & Desktop (md: 768px and up) */
+@media (min-width: 768px) {
+  .base-button {
+    min-height: 46px;
+    gap: 14px;
+    padding: 14px 1.25rem; /* 14px top/bottom, 20px left/right (px-5) */
+    font-size: 11px;
+  }
+}
