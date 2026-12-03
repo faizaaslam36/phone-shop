@@ -34,6 +34,20 @@ const PRODUCTS = [
     colors: ["#c5b39c", "#3b3b3d", "#f2f1ed", "#1e1e1f"],
     image: "/iphone-pro.png",
   },
+  {
+    id: 8888,
+    category: "iPhones",
+    brand: "Apple",
+    featured: true,
+    badge: "BESTSELLER",
+    badgeColor: BADGE.purple,
+    title: "iPhone 16 Pro",
+    specs: "128GB · Desert Titanium",
+    price: 999,
+    oldPrice: 1099,
+    colors: ["#c5b39c", "#3b3b3d", "#f2f1ed", "#1e1e1f"],
+    image: "/iphone-pro.png",
+  },
   
   {
     id: 2,
