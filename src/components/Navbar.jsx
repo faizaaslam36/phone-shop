@@ -21,7 +21,7 @@ const links = [
   { name: "Shop", path: "/shop" },
   { name: "Repairs", path: "/repairs" },
   { name: "About us", path: "/aboutus" },
-  { name: "Contact", path: "/contact" },
+  // { name: "Contact", path: "/contact" },
 ];
 
 // Icon ke upar chhota number (0 ho to kuch nahi dikhta)
